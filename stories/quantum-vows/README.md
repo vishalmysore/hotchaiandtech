@@ -1,10 +1,10 @@
+![Quantum Vows: a golden-age comic cover](images/hero.jpg)
+
 # ⚛️💍 Quantum Vows — *Til Death Do Us Part*
 
 > **A Hot Chai and Tech sci-fi paradox comic.**
 > In 2088, a bride and groom quantum-entangled their brains at the altar.
 > Ten years of perfect oneness later, one of them died… and the other one had to find out what was left.
-
-<p align="center"><img src="images/cover.png" alt="Quantum Vows cover" width="360"></p>
 
 **Genre:** romantic, haunting, mind-bending sci-fi · **Reading time:** 2 minutes · **Also a 60-second YouTube Short / Instagram Reel**
 
@@ -62,6 +62,7 @@ The story was first made as a 60-second 9:16 short. The comic panels are frames 
 - **Narration:** Kokoro TTS (`af_bella`), word-timed with Whisper
 - **Score and sound:** heartbeats, a crystalline synth and the "fracture", all generated in code. No third-party music.
 - **Comic layout:** Python (Pillow). Ink lines, halftone dots, caption boxes, speech bubbles and SFX lettering are all drawn in code.
+- **Title cover:** hand-drawn in code in the golden-age comic style of [Claude Drawing](https://github.com/cloveric/claude-drawing-skill) (MIT): brush ink lines, Ben-Day dots on three process plates, slightly off-register newsprint. No image model.
 
 ---
 
