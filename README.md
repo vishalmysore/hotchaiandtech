@@ -1,6 +1,6 @@
 # ☕ Hot Chai and Tech — Stories
 
-![Quantum Vows](stories/quantum-vows/images/hero.jpg)
+![Hot Chai and Tech — Sci-Fi Paradox Comics](images/hero.jpg)
 
 Short sci-fi paradox stories about AI, minds and the future, told as comics and as 60-second videos.
 Each story ends with a question we can't answer for you.
