@@ -30,9 +30,19 @@ Each story ends with a question we can't answer for you.
 | <a href="stories/time-dilation-prison/README.md"><img src="stories/time-dilation-prison/images/hero.jpg" width="220"></a> | **[Time-Dilation Pod — *10 Years Before Lunch*](stories/time-dilation-prison/README.md)** <br> Founders step into 10-minute neural-acceleration pods and emerge 10 subjective years smarter — trillion-dollar patents in hand, staring at their own children like strangers. | Beat time… or rush to the end? |
 | <a href="stories/two-brothers/README.md"><img src="stories/two-brothers/images/hero.jpg" width="220"></a> | **[Two Brothers — *Depth vs. Scale*](stories/two-brothers/README.md)** <br> Identical twins, one trillion-dollar race. Alex wires an AI chip straight into his motor cortex; Leo deploys 10,000 autonomous AI agents while he sleeps. | Who actually won? |
 
+## 🕵️‍♂️ Detective Derek Series
+
+Interactive whodunit noir mysteries — inspect the clues and name the killer before Part 2 drops.
+
+| Cover | Episode | The Mystery |
+|---|---|---|
+| <a href="derek/ep1-30000-feet-of-lies/README.md"><img src="derek/ep1-30000-feet-of-lies/images/hero.jpg" width="220"></a> | **[Episode 1 — *30,000 Feet of Lies*](derek/ep1-30000-feet-of-lies/README.md)** <br> A billionaire dies in Seat 4A at 30,000 feet. The captain calls it natural causes — Detective Derek spots an untouched water glass, a jawline puncture, and three suspects with deadly secrets. | Elena, Marcus, or Chloe? |
+
 ## 🗂️ Repository layout
 
 ```
+derek/
+  <episode-name>/  ← Detective Derek noir mystery series
 stories/
   <story-name>/
     README.md      ← the comic: pages, panel-by-panel story, the paradox
